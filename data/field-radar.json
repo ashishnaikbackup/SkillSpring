@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:28:55.930Z",
+  "generatedAt": "2026-11-29T10:26:02.739Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -153,11 +153,20 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-11-28T10:28:55.930Z",
+      "lastContentUpdate": "2026-11-29T10:26:02.739Z",
       "itemCount": 1
     }
   ],
   "items": [
+    {
+      "id": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+      "publishedAt": "2026-11-28T14:00:01.000Z",
+      "sourceId": "ieee-spectrum",
+      "sourceName": "IEEE Spectrum",
+      "category": "Engineering & Electronics"
+    },
     {
       "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
       "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
@@ -166,15 +175,6 @@
       "sourceId": "rbi",
       "sourceName": "Reserve Bank of India",
       "category": "Finance & India"
-    },
-    {
-      "id": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "publishedAt": "2026-11-27T14:00:01.000Z",
-      "sourceId": "ieee-spectrum",
-      "sourceName": "IEEE Spectrum",
-      "category": "Engineering & Electronics"
     },
     {
       "id": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
