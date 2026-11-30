@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:26:02.739Z",
+  "generatedAt": "2026-11-30T11:37:28.620Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -76,7 +76,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-11-28T10:28:55.930Z",
+      "lastContentUpdate": "2026-11-30T11:37:28.620Z",
       "itemCount": 1
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-11-28T10:28:55.930Z",
+      "lastContentUpdate": "2026-11-30T11:37:28.620Z",
       "itemCount": 1
     },
     {
@@ -117,10 +117,10 @@
       "name": "SEBI",
       "category": "Finance & India",
       "url": "https://www.sebi.gov.in/sebirss.xml",
-      "status": "failed",
-      "message": "fetch failed",
-      "lastStatusChange": "2026-11-28T10:28:55.930Z",
-      "lastContentUpdate": "2026-11-28T10:28:55.930Z",
+      "status": "ok",
+      "message": "Feed refreshed",
+      "lastStatusChange": "2026-11-30T11:37:28.620Z",
+      "lastContentUpdate": "2026-11-30T11:37:28.620Z",
       "itemCount": 1
     },
     {
@@ -153,28 +153,37 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-11-29T10:26:02.739Z",
+      "lastContentUpdate": "2026-11-30T11:37:28.620Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "publishedAt": "2026-11-28T14:00:01.000Z",
-      "sourceId": "ieee-spectrum",
-      "sourceName": "IEEE Spectrum",
-      "category": "Engineering & Electronics"
-    },
-    {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
-      "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
-      "publishedAt": "2026-11-27T20:45:00.000Z",
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64077",
+      "title": "Performance of Private Corporate Business Sector during Q2:2026-27",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64077",
+      "publishedAt": "2026-11-30T17:05:00.000Z",
       "sourceId": "rbi",
       "sourceName": "Reserve Bank of India",
       "category": "Finance & India"
+    },
+    {
+      "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+      "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+      "publishedAt": "2026-11-29T14:00:01.000Z",
+      "sourceId": "ieee-spectrum",
+      "sourceName": "IEEE Spectrum",
+      "category": "Engineering & Electronics"
     },
     {
       "id": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -184,15 +193,6 @@
       "sourceId": "cisa",
       "sourceName": "CISA Advisories",
       "category": "Cybersecurity"
-    },
-    {
-      "id": "https://huggingface.co/blog/video-trainium3",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "category": "AI & Data"
     },
     {
       "id": "https://www.microsoft.com/microsoft-365/roadmap?id=581895",
@@ -276,14 +276,13 @@
       "category": "Software Development"
     },
     {
-      "id": "https://www.sebi.gov.in/filings/public-issues/aug-2026/muthoot-fincorp-limited-drhp_103697.html",
-      "title": "Appeal No. 7167 of 2026 filed by Ravi",
-      "url": "https://www.sebi.gov.in/filings/public-issues/aug-2026/muthoot-fincorp-limited-drhp_103697.html",
+      "id": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
+      "title": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
       "publishedAt": null,
       "sourceId": "sebi",
       "sourceName": "SEBI",
-      "category": "Finance & India",
-      "summary": ""
+      "category": "Finance & India"
     }
   ]
 }
