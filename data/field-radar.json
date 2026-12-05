@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:12:42.231Z",
+  "generatedAt": "2026-12-05T10:43:44.191Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -43,7 +43,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-04T03:12:42.231Z",
+      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
       "itemCount": 1
     },
     {
@@ -76,7 +76,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-04T03:12:42.231Z",
+      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
       "itemCount": 1
     },
     {
@@ -98,7 +98,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-04T03:12:42.231Z",
+      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
       "itemCount": 1
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-04T03:12:42.231Z",
+      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
       "itemCount": 1
     },
     {
@@ -120,7 +120,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-30T11:37:28.620Z",
-      "lastContentUpdate": "2026-12-04T03:12:42.231Z",
+      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
       "itemCount": 1
     },
     {
@@ -131,7 +131,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-06T09:27:04.755Z",
-      "lastContentUpdate": "2026-12-04T03:12:42.231Z",
+      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
       "itemCount": 1
     },
     {
@@ -153,37 +153,64 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-04T03:12:42.231Z",
+      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
-      "title": "Outlook: Calendar Lock Screen Widget for iOS",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582705",
-      "publishedAt": "2026-12-04T00:17:04.000Z",
+      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
+      "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
+      "publishedAt": "2026-12-04T23:55:00.000Z",
       "sourceId": "m365-roadmap",
       "sourceName": "Microsoft 365 Roadmap",
       "category": "Office & Productivity"
     },
     {
-      "id": "https://huggingface.co/blog/qwen4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+      "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+      "publishedAt": "2026-12-04T19:20:00.000Z",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "category": "Finance & India"
+    },
+    {
+      "id": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "publishedAt": "2026-12-04T18:00:01.000Z",
+      "sourceId": "ieee-spectrum",
+      "sourceName": "IEEE Spectrum",
+      "category": "Engineering & Electronics"
+    },
+    {
+      "id": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
       "category": "AI & Data"
     },
     {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
-      "title": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on December 04, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
-      "publishedAt": "2026-12-03T19:05:00.000Z",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "category": "Finance & India"
+      "id": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "sourceId": "cisa",
+      "sourceName": "CISA Advisories",
+      "category": "Cybersecurity"
     },
     {
       "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -195,15 +222,6 @@
       "category": "AI & Data"
     },
     {
-      "id": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
-      "title": "AI Safety Has a Lot to Learn From Aviation",
-      "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
-      "publishedAt": "2026-12-03T16:00:02.000Z",
-      "sourceId": "ieee-spectrum",
-      "sourceName": "IEEE Spectrum",
-      "category": "Engineering & Electronics"
-    },
-    {
       "id": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
       "title": "How to prevent drift in your design system",
       "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
@@ -211,24 +229,6 @@
       "sourceId": "figma",
       "sourceName": "Figma Blog",
       "category": "Design & Creative"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/intuit",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News",
-      "category": "AI & Data"
-    },
-    {
-      "id": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "sourceId": "cisa",
-      "sourceName": "CISA Advisories",
-      "category": "Cybersecurity"
     },
     {
       "id": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
@@ -276,9 +276,9 @@
       "category": "Software Development"
     },
     {
-      "id": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
-      "title": "Exemption Order in the matter of Kirloskar Industries Limited",
-      "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
+      "id": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
+      "title": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
       "publishedAt": null,
       "sourceId": "sebi",
       "sourceName": "SEBI",
