@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:43:44.191Z",
+  "generatedAt": "2026-12-06T10:24:52.204Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -43,7 +43,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
+      "lastContentUpdate": "2026-12-06T10:24:52.204Z",
       "itemCount": 1
     },
     {
@@ -153,11 +153,29 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
+      "lastContentUpdate": "2026-12-06T10:24:52.204Z",
       "itemCount": 1
     }
   ],
   "items": [
+    {
+      "id": "https://spectrum.ieee.org/robot-sounds",
+      "title": "The Ups and Downs of Robot Sounds",
+      "url": "https://spectrum.ieee.org/robot-sounds",
+      "publishedAt": "2026-12-05T14:00:01.000Z",
+      "sourceId": "ieee-spectrum",
+      "sourceName": "IEEE Spectrum",
+      "category": "Engineering & Electronics"
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News",
+      "category": "AI & Data"
+    },
     {
       "id": "https://www.microsoft.com/microsoft-365/roadmap?id=570156",
       "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
@@ -175,24 +193,6 @@
       "sourceId": "rbi",
       "sourceName": "Reserve Bank of India",
       "category": "Finance & India"
-    },
-    {
-      "id": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
-      "title": "The Future of Transistor Wires Is the Topological Conductor",
-      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
-      "publishedAt": "2026-12-04T18:00:01.000Z",
-      "sourceId": "ieee-spectrum",
-      "sourceName": "IEEE Spectrum",
-      "category": "Engineering & Electronics"
-    },
-    {
-      "id": "https://openai.com/index/expanding-ai-access-california-government",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News",
-      "category": "AI & Data"
     },
     {
       "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
