@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:24:52.204Z",
+  "generatedAt": "2026-12-07T11:35:34.621Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
+      "lastContentUpdate": "2026-12-07T11:35:34.621Z",
       "itemCount": 1
     },
     {
@@ -120,7 +120,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-30T11:37:28.620Z",
-      "lastContentUpdate": "2026-12-05T10:43:44.191Z",
+      "lastContentUpdate": "2026-12-07T11:35:34.621Z",
       "itemCount": 1
     },
     {
@@ -153,16 +153,25 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-06T10:24:52.204Z",
+      "lastContentUpdate": "2026-12-07T11:35:34.621Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://spectrum.ieee.org/robot-sounds",
-      "title": "The Ups and Downs of Robot Sounds",
-      "url": "https://spectrum.ieee.org/robot-sounds",
-      "publishedAt": "2026-12-05T14:00:01.000Z",
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+      "title": "RBI releases data on ECB / FCCB / RDB for October 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
+      "publishedAt": "2026-12-07T15:00:00.000Z",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "category": "Finance & India"
+    },
+    {
+      "id": "https://spectrum.ieee.org/moth-antenna-detector-drone",
+      "title": "Drone Uses Moth Antennae to Follow Scents",
+      "url": "https://spectrum.ieee.org/moth-antenna-detector-drone",
+      "publishedAt": "2026-12-06T14:00:01.000Z",
       "sourceId": "ieee-spectrum",
       "sourceName": "IEEE Spectrum",
       "category": "Engineering & Electronics"
@@ -184,15 +193,6 @@
       "sourceId": "m365-roadmap",
       "sourceName": "Microsoft 365 Roadmap",
       "category": "Office & Productivity"
-    },
-    {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
-      "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
-      "publishedAt": "2026-12-04T19:20:00.000Z",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "category": "Finance & India"
     },
     {
       "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -276,9 +276,9 @@
       "category": "Software Development"
     },
     {
-      "id": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
-      "title": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
+      "id": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207172%20of%202026_p.pdf",
+      "title": "Appeal No. 7172 of 2026 filed by Chander Mohan Mehra",
+      "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207172%20of%202026_p.pdf",
       "publishedAt": null,
       "sourceId": "sebi",
       "sourceName": "SEBI",
