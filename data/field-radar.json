@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:00:00.297Z",
+  "generatedAt": "2026-12-14T17:28:19.053Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-09T14:54:31.987Z",
+      "lastContentUpdate": "2026-12-14T17:28:19.053Z",
       "itemCount": 1
     },
     {
@@ -32,7 +32,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-23T10:48:18.284Z",
-      "lastContentUpdate": "2026-12-11T18:13:08.913Z",
+      "lastContentUpdate": "2026-12-14T17:28:19.053Z",
       "itemCount": 1
     },
     {
@@ -43,7 +43,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-12T16:55:19.797Z",
+      "lastContentUpdate": "2026-12-14T17:28:19.053Z",
       "itemCount": 1
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-13T16:00:00.297Z",
+      "lastContentUpdate": "2026-12-14T17:28:19.053Z",
       "itemCount": 1
     },
     {
@@ -120,7 +120,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-30T11:37:28.620Z",
-      "lastContentUpdate": "2026-12-11T18:13:08.913Z",
+      "lastContentUpdate": "2026-12-14T17:28:19.053Z",
       "itemCount": 1
     },
     {
@@ -131,7 +131,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-06T09:27:04.755Z",
-      "lastContentUpdate": "2026-12-12T16:55:19.797Z",
+      "lastContentUpdate": "2026-12-14T17:28:19.053Z",
       "itemCount": 1
     },
     {
@@ -153,19 +153,55 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-12T16:55:19.797Z",
+      "lastContentUpdate": "2026-12-14T17:28:19.053Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
-      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-      "publishedAt": "2026-12-12T14:00:01.000Z",
+      "id": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+      "title": "Auction of Government of India Dated Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+      "publishedAt": "2026-12-14T19:15:00.000Z",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "category": "Finance & India"
+    },
+    {
+      "id": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+      "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "publishedAt": "2026-12-14T15:30:01.000Z",
       "sourceId": "ieee-spectrum",
       "sourceName": "IEEE Spectrum",
       "category": "Engineering & Electronics"
+    },
+    {
+      "id": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "sourceId": "cisa",
+      "sourceName": "CISA Advisories",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "https://blog.python.org/2026/12/abi3t/",
+      "title": "Stable ABI for Free-Threaded Builds",
+      "url": "https://blog.python.org/2026/12/abi3t/",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "sourceId": "python",
+      "sourceName": "Python Insider",
+      "category": "Programming"
     },
     {
       "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583104",
@@ -177,24 +213,6 @@
       "category": "Office & Productivity"
     },
     {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
-      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
-      "publishedAt": "2026-12-11T19:10:00.000Z",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "category": "Finance & India"
-    },
-    {
-      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News",
-      "category": "AI & Data"
-    },
-    {
       "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -202,15 +220,6 @@
       "sourceId": "deepmind",
       "sourceName": "Google DeepMind",
       "category": "AI & Data"
-    },
-    {
-      "id": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "sourceId": "cisa",
-      "sourceName": "CISA Advisories",
-      "category": "Cybersecurity"
     },
     {
       "id": "https://huggingface.co/blog/training-swarms-part-2",
@@ -249,15 +258,6 @@
       "category": "Design & Creative"
     },
     {
-      "id": "https://blog.python.org/2026/12/python-3153-31411/",
-      "title": "Python 3.15.3 and 3.14.11 are out",
-      "url": "https://blog.python.org/2026/12/python-3153-31411/",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "sourceId": "python",
-      "sourceName": "Python Insider",
-      "category": "Programming"
-    },
-    {
       "id": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/07/announcing-the-public-preview-of-the-link-to-fabric-monitoring-dashboard/",
       "title": "Announcing the public preview of the Link to Fabric monitoring dashboard",
       "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/07/announcing-the-public-preview-of-the-link-to-fabric-monitoring-dashboard/",
@@ -267,18 +267,18 @@
       "category": "Office & Analytics"
     },
     {
-      "id": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "id": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
       "publishedAt": null,
       "sourceId": "google-dev",
       "sourceName": "Google Developers",
       "category": "Software Development"
     },
     {
-      "id": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-      "title": "Final Order in respect of Oro Financial Consultants Private Limited",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
+      "id": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+      "title": "Settlement Order in the matter of Axis Securities Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
       "publishedAt": null,
       "sourceId": "sebi",
       "sourceName": "SEBI",
