@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:29:02.393Z",
+  "generatedAt": "2026-12-17T08:28:18.733Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -21,7 +21,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -32,7 +32,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-23T10:48:18.284Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -54,7 +54,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -65,7 +65,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -76,7 +76,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -98,7 +98,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-16T13:29:02.393Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-16T13:29:02.393Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -131,7 +131,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-06T09:27:04.755Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     },
     {
@@ -153,28 +153,82 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
-      "title": "Conversion/Switch of Government of India Dated Securities",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
-      "publishedAt": "2026-12-16T17:40:00.000Z",
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211",
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat– Extension of period",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211",
+      "publishedAt": "2026-12-17T13:35:00.000Z",
       "sourceId": "rbi",
       "sourceName": "Reserve Bank of India",
       "category": "Finance & India"
     },
     {
-      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
-      "title": "Microsoft Agent 365: FinOps - Agent value metrics",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
-      "publishedAt": "2026-12-16T00:25:33.000Z",
+      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+      "publishedAt": "2026-12-17T00:15:34.000Z",
       "sourceId": "m365-roadmap",
       "sourceName": "Microsoft 365 Roadmap",
       "category": "Office & Productivity"
+    },
+    {
+      "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "sourceId": "github",
+      "sourceName": "GitHub Blog",
+      "category": "Software Development"
+    },
+    {
+      "id": "https://spectrum.ieee.org/formal-verification-code",
+      "title": "The Solution to AI Slop Code May Be Formal Verification",
+      "url": "https://spectrum.ieee.org/formal-verification-code",
+      "publishedAt": "2026-12-16T16:00:02.000Z",
+      "sourceId": "ieee-spectrum",
+      "sourceName": "IEEE Spectrum",
+      "category": "Engineering & Electronics"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "sourceId": "cisa",
+      "sourceName": "CISA Advisories",
+      "category": "Cybersecurity"
     },
     {
       "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -186,33 +240,6 @@
       "category": "AI & Data"
     },
     {
-      "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "publishedAt": "2026-12-15T18:01:30.000Z",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "category": "AI & Data"
-    },
-    {
-      "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "publishedAt": "2026-12-15T18:00:53.000Z",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face Blog",
-      "category": "AI & Data"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "sourceId": "google-ai",
-      "sourceName": "Google AI",
-      "category": "AI & Data"
-    },
-    {
       "id": "https://www.figma.com/blog/9-figma-agent-updates/",
       "title": "9 updates that change how you work with the Figma agent",
       "url": "https://www.figma.com/blog/9-figma-agent-updates/",
@@ -220,33 +247,6 @@
       "sourceId": "figma",
       "sourceName": "Figma Blog",
       "category": "Design & Creative"
-    },
-    {
-      "id": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "sourceId": "github",
-      "sourceName": "GitHub Blog",
-      "category": "Software Development"
-    },
-    {
-      "id": "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist",
-      "title": "Smart Wildfire Sensors Sniff Out Blazes as They’re Just Starting",
-      "url": "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist",
-      "publishedAt": "2026-12-15T15:00:03.000Z",
-      "sourceId": "ieee-spectrum",
-      "sourceName": "IEEE Spectrum",
-      "category": "Engineering & Electronics"
-    },
-    {
-      "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "title": "Siemens Polarion",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "sourceId": "cisa",
-      "sourceName": "CISA Advisories",
-      "category": "Cybersecurity"
     },
     {
       "id": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
@@ -267,9 +267,9 @@
       "category": "Office & Analytics"
     },
     {
-      "id": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-      "title": "Google AI Studio: Publish more, see your data, track usage",
-      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "id": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
       "publishedAt": null,
       "sourceId": "google-dev",
       "sourceName": "Google Developers",
