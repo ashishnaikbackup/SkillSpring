@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:18:26.036Z",
+  "generatedAt": "2026-12-19T07:56:19.837Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -21,7 +21,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -32,7 +32,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-23T10:48:18.284Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -43,7 +43,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -54,7 +54,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -87,7 +87,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -98,7 +98,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-17T08:28:18.733Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -120,7 +120,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-30T11:37:28.620Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -131,7 +131,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-06T09:27:04.755Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -142,7 +142,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     },
     {
@@ -153,19 +153,91 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-18T08:18:26.036Z",
+      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
-      "title": "626 th Meeting of Central Board of the Reserve Bank of India",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
-      "publishedAt": "2026-12-18T12:40:00.000Z",
+      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
+      "title": "SharePoint: Target news notifications to a specific audience",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
+      "publishedAt": "2026-12-18T23:15:16.000Z",
+      "sourceId": "m365-roadmap",
+      "sourceName": "Microsoft 365 Roadmap",
+      "category": "Office & Productivity"
+    },
+    {
+      "id": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
+      "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
+      "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
+      "publishedAt": "2026-12-18T19:41:42.000Z",
+      "sourceId": "power-platform",
+      "sourceName": "Microsoft Power Platform",
+      "category": "Office & Analytics"
+    },
+    {
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+      "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+      "publishedAt": "2026-12-18T19:05:00.000Z",
       "sourceId": "rbi",
       "sourceName": "Reserve Bank of India",
       "category": "Finance & India"
+    },
+    {
+      "id": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "publishedAt": "2026-12-18T17:30:01.000Z",
+      "sourceId": "ieee-spectrum",
+      "sourceName": "IEEE Spectrum",
+      "category": "Engineering & Electronics"
+    },
+    {
+      "id": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "sourceId": "github",
+      "sourceName": "GitHub Blog",
+      "category": "Software Development"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+      "title": "Jeetu Patel’s 10 rules for building AI products at scale",
+      "url": "https://www.figma.com/blog/jeetu-patels-10-rules/",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "sourceId": "figma",
+      "sourceName": "Figma Blog",
+      "category": "Design & Creative"
+    },
+    {
+      "id": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "sourceId": "cisa",
+      "sourceName": "CISA Advisories",
+      "category": "Cybersecurity"
+    },
+    {
+      "id": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "sourceId": "openai",
+      "sourceName": "OpenAI News",
+      "category": "AI & Data"
     },
     {
       "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -175,78 +247,6 @@
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
       "category": "AI & Data"
-    },
-    {
-      "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "publishedAt": "2026-12-17T23:34:10.000Z",
-      "sourceId": "github",
-      "sourceName": "GitHub Blog",
-      "category": "Software Development"
-    },
-    {
-      "id": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
-      "title": "How we built a data ecosystem for AI agents",
-      "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
-      "publishedAt": "2026-12-17T21:13:00.000Z",
-      "sourceId": "figma",
-      "sourceName": "Figma Blog",
-      "category": "Design & Creative"
-    },
-    {
-      "id": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
-      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
-      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
-      "publishedAt": "2026-12-17T19:26:05.000Z",
-      "sourceId": "ieee-spectrum",
-      "sourceName": "IEEE Spectrum",
-      "category": "Engineering & Electronics"
-    },
-    {
-      "id": "https://openai.com/index/global-post-election-report",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "sourceId": "openai",
-      "sourceName": "OpenAI News",
-      "category": "AI & Data"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "sourceId": "google-ai",
-      "sourceName": "Google AI",
-      "category": "AI & Data"
-    },
-    {
-      "id": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-      "title": "Inductive Automation Ignition",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "sourceId": "cisa",
-      "sourceName": "CISA Advisories",
-      "category": "Cybersecurity"
-    },
-    {
-      "id": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/",
-      "title": "Introducing near real-time data refresh for Power Pages",
-      "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/",
-      "publishedAt": "2026-12-17T08:49:20.000Z",
-      "sourceId": "power-platform",
-      "sourceName": "Microsoft Power Platform",
-      "category": "Office & Analytics"
-    },
-    {
-      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
-      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
-      "publishedAt": "2026-12-17T00:15:34.000Z",
-      "sourceId": "m365-roadmap",
-      "sourceName": "Microsoft 365 Roadmap",
-      "category": "Office & Productivity"
     },
     {
       "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -267,18 +267,18 @@
       "category": "Programming"
     },
     {
-      "id": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "id": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
       "publishedAt": null,
       "sourceId": "google-dev",
       "sourceName": "Google Developers",
       "category": "Software Development"
     },
     {
-      "id": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
-      "title": "Appeal No. 7189 of 2026 filed by Ajay Singh",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
+      "id": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+      "title": "Settlement order in the matter of Suumaya Industries Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
       "publishedAt": null,
       "sourceId": "sebi",
       "sourceName": "SEBI",
