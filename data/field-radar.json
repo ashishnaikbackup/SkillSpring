@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:56:19.837Z",
+  "generatedAt": "2026-12-20T08:12:42.252Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
+      "lastContentUpdate": "2026-12-20T08:12:42.252Z",
       "itemCount": 1
     },
     {
@@ -153,11 +153,29 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-19T07:56:19.837Z",
+      "lastContentUpdate": "2026-12-20T08:12:42.252Z",
       "itemCount": 1
     }
   ],
   "items": [
+    {
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "publishedAt": "2026-12-19T17:25:00.000Z",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "category": "Finance & India"
+    },
+    {
+      "id": "https://spectrum.ieee.org/top-transportation-news-2026",
+      "title": "The Top 6 Transportation Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-transportation-news-2026",
+      "publishedAt": "2026-12-19T15:00:01.000Z",
+      "sourceId": "ieee-spectrum",
+      "sourceName": "IEEE Spectrum",
+      "category": "Engineering & Electronics"
+    },
     {
       "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
       "title": "SharePoint: Target news notifications to a specific audience",
@@ -175,24 +193,6 @@
       "sourceId": "power-platform",
       "sourceName": "Microsoft Power Platform",
       "category": "Office & Analytics"
-    },
-    {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
-      "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
-      "publishedAt": "2026-12-18T19:05:00.000Z",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "category": "Finance & India"
-    },
-    {
-      "id": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
-      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-      "publishedAt": "2026-12-18T17:30:01.000Z",
-      "sourceId": "ieee-spectrum",
-      "sourceName": "IEEE Spectrum",
-      "category": "Engineering & Electronics"
     },
     {
       "id": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
