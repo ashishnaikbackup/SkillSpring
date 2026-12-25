@@ -69,6 +69,23 @@ for (const file of files.filter((f) => f.endsWith(".html"))) {
   }
 }
 
+// Site basics: favicon, meta description, 404 page, robots and sitemap.
+for (const file of files.filter((f) => f.endsWith(".html"))) {
+  const h = fs.readFileSync(file, "utf8");
+  if (!/rel=["']icon["']/i.test(h)) fail(`${relative(file)} is missing a favicon link.`);
+  if (!/<meta\s+name=["']description["']/i.test(h)) fail(`${relative(file)} is missing a meta description.`);
+}
+for (const required of ["favicon.svg", "robots.txt", "sitemap.xml", "404.html"]) {
+  if (!fs.existsSync(required) && !files.some((f) => relative(f) === required)) fail(`${required} is missing.`);
+}
+{
+  const map = fs.existsSync("sitemap.xml") ? fs.readFileSync("sitemap.xml", "utf8") : "";
+  for (const f of files.filter((f) => f.endsWith(".html")).map(relative)) {
+    if (["404.html", "essential-course.html", "topic.html"].includes(f)) continue;
+    if (!map.includes(f === "index.html" ? "SkillSpring/</loc>" : "/" + f + "</loc>")) fail(`sitemap.xml does not list ${f}.`);
+  }
+}
+
 // Shared UI/UX contract: every published page must expose the shared design layer and a working skip target.
 for (const file of files.filter((f) => f.endsWith(".html"))) {
   const html = fs.readFileSync(file, "utf8");

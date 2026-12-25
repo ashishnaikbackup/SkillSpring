@@ -270,3 +270,10 @@ Authoring is paused at a stable v1. See [HANDOFF.md](HANDOFF.md) for what exists
 ## Final close-out — 23 November 2026
 
 v1 is complete and deployed (about 307 lessons, 41 graded challenges, 16 worked brief examples). Remaining work is human review, manual QA and mentor feedback; see [HANDOFF.md](HANDOFF.md).
+
+
+## Site basics added — 25 December 2026
+
+- **Gaps found in a post-wrap audit:** no favicon (every page requested a missing icon), 11 pages without a meta description (all lesson-engine course pages and the essential-course page), no custom 404 page, no `robots.txt` or `sitemap.xml`.
+- **Added:** `favicon.svg` linked from every page, descriptions on every page, a styled `404.html` with the skip link and theme, `robots.txt` and `sitemap.xml` (assumes the public URL `https://ashishnaikbackup.github.io/SkillSpring/`; update if the site moves). The validator now fails if a page lacks an icon or description, if those four files are missing, or if the sitemap omits a page.
+- No course content changed. Internal links were checked: none broken. Review status is unchanged: AI-drafted, pending expert review.
