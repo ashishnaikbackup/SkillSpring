@@ -1,11 +1,12 @@
 # Review packet: Microsoft Power BI: Beginner to Professional Business Intelligence
 
-- Course key: `powerbi`  ·  Lessons: 9  ·  Review interval: 30 days
+- Course key: `powerbi`  ·  Lessons: 10  ·  Review interval: 30 days
 - Current status: `initial-review-required`  ·  Last reviewed: never
 - Content files: `essential-courses.js`, `powerbi-project.html`, `docs/POWER_BI_RETAIL_PROJECT.md`, `data/powerbi-sales.csv`, `data/powerbi-products.csv`, `data/powerbi-regions.csv`
 - Official sources to check against:
   - https://learn.microsoft.com/en-us/power-bi/
   - https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory
+  - https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new
 
 ## Reviewer checklist (tick after reading all lessons)
 
@@ -187,7 +188,37 @@ YoY Growth % = DIVIDE([Total Sales] - [Sales Last Year], [Sales Last Year])
 
 **Findings:** _none yet_
 
-### 9. Professional BI capstone & interview readiness
+### 9. Copilot, AI features & modern project formats
+
+**Concept.** Power BI changes every month, so learn the stable ideas and check the current documentation for details. Copilot features let people ask questions about report data, and administrators and model owners can control which semantic models Copilot may use; Microsoft has renamed the model-level setting that marks a model as ready, so look it up in current documentation. Good AI answers depend on a clean model: clear names, correct relationships, descriptions and well-defined measures. Reports can also be saved as Power BI project files, where the report definition and the semantic model are stored as separate folders of text. New reports now use the PBIR report format by default, and models can be edited as text in TMDL. Text-based projects work with version control, code review and teamwork, which the old single binary file did not. Always update Power BI Desktop regularly because older versions can lose features such as saving to OneDrive or SharePoint.
+
+**Example**
+
+```
+Example project folder (names are fictional)
+RetailSales.pbip
+RetailSales.Report/definition/        report pages and visuals as text
+RetailSales.SemanticModel/definition/  tables, relationships and measures as text
+
+A measure written in TMDL
+table Sales
+	measure 'Total Sales' = SUM(Sales[Amount])
+		formatString: #,0
+	measure 'Orders' = DISTINCTCOUNT(Sales[OrderID])
+```
+
+**Explanation / note.** Features, names and previews change often. This lesson was checked against Microsoft's 2026 monthly summaries (PBIR as default, TMDL view generally available, the Copilot approval setting and the requirement to keep Desktop updated). Confirm details in the current documentation before relying on them.
+
+**Task.** Prepare a small fictional model for AI questions. Rename columns in plain language, add a description to five measures, check relationships, then ask five questions in Copilot or write the expected answers if you do not have access. Save the report as a project folder, put it in Git, change one measure and read the difference in the diff. Write one paragraph on what the AI answered correctly and where it was wrong.
+
+**Quiz.** Why does a clean, well-described model matter for Copilot answers?
+- Correct: The AI answers from the model, so poor names and relationships give poor answers
+- Wrong: Copilot ignores the model and reads the visuals only
+- Wrong: Clean models only help with printing
+
+**Findings:** _none yet_
+
+### 10. Professional BI capstone & interview readiness
 
 **Concept.** A professional BI project starts with stakeholder questions and metric definitions. Document grain, source, transformations, model, measures, validation and limitations. Prepare to explain why you chose each visual and measure.
 

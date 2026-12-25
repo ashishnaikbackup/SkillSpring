@@ -215,7 +215,8 @@
       "reviewIntervalDays": 30,
       "sources": [
         "https://learn.microsoft.com/en-us/power-bi/",
-        "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory"
+        "https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory",
+        "https://learn.microsoft.com/en-us/power-bi/fundamentals/whats-new"
       ],
       "reviewStatus": "initial-review-required",
       "contentFiles": [
@@ -331,7 +332,8 @@
       "reviewIntervalDays": 30,
       "sources": [
         "https://docs.github.com/en/copilot",
-        "https://platform.openai.com/docs/"
+        "https://platform.openai.com/docs/",
+        "https://modelcontextprotocol.io/"
       ],
       "reviewStatus": "initial-review-required",
       "contentFiles": [

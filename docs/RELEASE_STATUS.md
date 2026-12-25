@@ -277,3 +277,10 @@ v1 is complete and deployed (about 307 lessons, 41 graded challenges, 16 worked 
 - **Gaps found in a post-wrap audit:** no favicon (every page requested a missing icon), 11 pages without a meta description (all lesson-engine course pages and the essential-course page), no custom 404 page, no `robots.txt` or `sitemap.xml`.
 - **Added:** `favicon.svg` linked from every page, descriptions on every page, a styled `404.html` with the skip link and theme, `robots.txt` and `sitemap.xml` (assumes the public URL `https://ashishnaikbackup.github.io/SkillSpring/`; update if the site moves). The validator now fails if a page lacks an icon or description, if those four files are missing, or if the sitemap omits a page.
 - No course content changed. Internal links were checked: none broken. Review status is unchanged: AI-drafted, pending expert review.
+
+
+## Freshness refresh for the 30-day courses — 25 December 2026
+
+- **Why:** Power BI, Power Automate and AI-Assisted Coding have 30-day review intervals and had not been touched since October. A web check of Microsoft's 2026 monthly summaries and release plans and of 2026 developer sources found real changes the lessons did not mention.
+- **Added one lesson to each:** Power BI (Copilot and AI features, PBIR/TMDL project formats, keeping Desktop updated), Power Automate (Copilot and agents, classic versus modern designer, when to use AI versus plain steps, human review) and AI-Assisted Coding (AGENTS.md, MCP, agent skills, spec-driven development and their security risks). Each lesson tells learners to confirm details in current documentation; product names, previews and licences change monthly.
+- **Sources:** added Power BI "What's new" and the Model Context Protocol site to the review manifest. Review dates are unchanged: a human reviewer still has to verify these courses and set `lastReviewed`. Power BI, Power Automate and AI-Assisted Coding should be reviewed first.
