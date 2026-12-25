@@ -1,11 +1,12 @@
 # Review packet: AI-Assisted & Vibe Coding: From Prompt to Reliable Software
 
-- Course key: `vibecoding`  ·  Lessons: 11  ·  Review interval: 30 days
+- Course key: `vibecoding`  ·  Lessons: 12  ·  Review interval: 30 days
 - Current status: `initial-review-required`  ·  Last reviewed: never
 - Content files: `essential-courses.js`
 - Official sources to check against:
   - https://docs.github.com/en/copilot
   - https://platform.openai.com/docs/
+  - https://modelcontextprotocol.io/
 
 ## Reviewer checklist (tick after reading all lessons)
 
@@ -217,7 +218,44 @@ Deploy a static demo to a preview environment, check mobile layout, inspect cons
 
 **Findings:** _none yet_
 
-### 11. Build a complete AI-assisted project
+### 11. Context files, MCP & spec-driven development
+
+**Concept.** Modern coding agents work best when they are given the right context. A project instruction file, commonly named AGENTS.md, tells any agent how to build, test and style the project; some tools use their own file name for the same idea. Model Context Protocol, or MCP, is an open standard that lets an agent connect to tools and data such as a database, an issue tracker or documentation. Agent skills are reusable folders of instructions an agent loads when relevant. Spec-driven development starts with a written specification, then a plan, then small tasks, and only then lets the agent write code, with tests as the proof. These tools are powerful, so treat them as part of your security surface: install only trusted MCP servers and skills, give them the minimum access, never place secrets in context files, and review what an agent wants to run. Standards and product names move quickly, so check the current documentation of the tool you use.
+
+**Example**
+
+```
+# AGENTS.md (fictional project)
+Setup: npm install
+Test: npm test (must pass before any commit)
+Style: small functions, no new dependencies without asking
+Never: read or print .env files, run destructive commands, push to main
+
+# spec.md
+Goal: a habit tracker that stores data in the browser
+Must: add a habit, mark it done today, show a 7-day streak
+Edge cases: empty name, duplicate name, no data yet
+Done when: tests for each rule pass and keyboard use works
+
+# tasks.md
+1. Write failing tests for the streak rule
+2. Implement the streak function
+3. Build the add and mark-done form
+4. Run all tests and review the diff
+```
+
+**Explanation / note.** Reflects 2026 developer sources on AGENTS.md, MCP, agent skills and spec-driven workflows, including warnings about supply-chain risks. Not tied to one product. A teacher should check examples against the tool your learners use.
+
+**Task.** Write an AGENTS.md, a one-page spec and a task list for a small project of your choice. Give them to an AI coding tool, or follow them yourself, and keep a log. Record which instruction prevented a mistake, which edge case the spec missed, and one command you refused to let the agent run. Review the final diff before you commit.
+
+**Quiz.** Why treat MCP servers and agent skills as a security risk?
+- Correct: They can read data and run actions, so untrusted ones can leak secrets or cause harm
+- Wrong: They only change the colours of the editor
+- Wrong: They are always reviewed by the tool vendor
+
+**Findings:** _none yet_
+
+### 12. Build a complete AI-assisted project
 
 **Concept.** Choose a small real problem. Write requirements, design a simple architecture, implement one slice at a time, review code, test edge cases, document setup and deploy. Record which parts AI assisted and what you verified.
 

@@ -1,6 +1,6 @@
 # Review packet: Microsoft Power Automate: Workflow Automation Foundations
 
-- Course key: `powerautomate`  ·  Lessons: 8  ·  Review interval: 30 days
+- Course key: `powerautomate`  ·  Lessons: 9  ·  Review interval: 30 days
 - Current status: `initial-review-required`  ·  Last reviewed: never
 - Content files: `essential-courses.js`
 - Official sources to check against:
@@ -174,7 +174,33 @@ Naming: Get open tasks, Keep title and owner, Email weekly summary
 
 **Findings:** _none yet_
 
-### 8. Professional automation capstone
+### 8. Copilot, agents & choosing the right automation
+
+**Concept.** Power Automate now sits beside AI agents. Cloud flows can call AI actions and Copilot Studio agents, desktop flows can be called from agents when a task needs exact, repeatable steps, and Model Context Protocol servers let agents use tools through a standard interface. The newer cloud flow designer and Copilot for building flows are available alongside the classic designer, and Microsoft's own documentation compares the two designers. AI is flexible but can be wrong, so keep deterministic steps for money, approvals and records, and use AI for reading, summarising and classifying with a human check. Decide with a simple test: if the steps are fixed and the data is structured, use a plain flow; if the input is messy text, add AI and review its output; if you need judgement, keep a person in the loop. Features and licences change each release wave, so check your tenant.
+
+**Example**
+
+```
+Support inbox triage (fictional)
+Trigger: new email in a shared mailbox
+AI step: classify as billing, technical or other, and extract the order number
+Condition: confidence is low or the order number is missing -> send to a person for review
+Plain steps: create a ticket row, notify the right Teams channel, log the result
+Error path: on failure, post to an admin channel and keep the original email
+```
+
+**Explanation / note.** Based on Microsoft's 2026 release wave 1 overview (Copilot Studio actions in cloud flows, desktop flows called from agents, an MCP server) and its classic versus modern designer documentation. Availability depends on licence and tenant, and Microsoft publishes new features on its AI at Work roadmap rather than release plans from September 2026.
+
+**Task.** Design, on paper or in a practice tenant, a flow with one AI step and one plain step for a fictional task. List what could go wrong with the AI step, add a human review rule, and write test cases including a messy email, an empty email and a very long email. Record which steps are deterministic and why.
+
+**Quiz.** Why keep a human review step after an AI classification?
+- Correct: AI output can be wrong, so uncertain or high-impact cases need a person to check
+- Wrong: AI steps never fail
+- Wrong: It makes the flow run faster
+
+**Findings:** _none yet_
+
+### 9. Professional automation capstone
 
 **Concept.** Choose a repeatable low-risk workflow, document current effort, design triggers and actions, test edge cases, assign an owner and define a manual fallback.
 
