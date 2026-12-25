@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ashishnaikbackup.github.io/SkillSpring/sitemap.xml
