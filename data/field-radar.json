@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:14:11.803Z",
+  "generatedAt": "2026-12-26T08:40:24.661Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-25T06:14:11.803Z",
+      "lastContentUpdate": "2026-12-26T08:40:24.661Z",
       "itemCount": 1
     },
     {
@@ -153,28 +153,28 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-25T06:14:11.803Z",
+      "lastContentUpdate": "2026-12-26T08:40:24.661Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
-      "title": "Auction of State Government Securities",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
-      "publishedAt": "2026-12-24T18:45:00.000Z",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "category": "Finance & India"
-    },
-    {
-      "id": "https://spectrum.ieee.org/top-telecom-stories-2026",
-      "title": "The Top 5 Telecom Stories of 2026",
-      "url": "https://spectrum.ieee.org/top-telecom-stories-2026",
-      "publishedAt": "2026-12-24T15:00:03.000Z",
+      "id": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "publishedAt": "2026-12-25T17:00:02.000Z",
       "sourceId": "ieee-spectrum",
       "sourceName": "IEEE Spectrum",
       "category": "Engineering & Electronics"
+    },
+    {
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "category": "Finance & India"
     },
     {
       "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
