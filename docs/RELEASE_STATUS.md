@@ -284,3 +284,8 @@ v1 is complete and deployed (about 307 lessons, 41 graded challenges, 16 worked 
 - **Why:** Power BI, Power Automate and AI-Assisted Coding have 30-day review intervals and had not been touched since October. A web check of Microsoft's 2026 monthly summaries and release plans and of 2026 developer sources found real changes the lessons did not mention.
 - **Added one lesson to each:** Power BI (Copilot and AI features, PBIR/TMDL project formats, keeping Desktop updated), Power Automate (Copilot and agents, classic versus modern designer, when to use AI versus plain steps, human review) and AI-Assisted Coding (AGENTS.md, MCP, agent skills, spec-driven development and their security risks). Each lesson tells learners to confirm details in current documentation; product names, previews and licences change monthly.
 - **Sources:** added Power BI "What's new" and the Model Context Protocol site to the review manifest. Review dates are unchanged: a human reviewer still has to verify these courses and set `lastReviewed`. Power BI, Power Automate and AI-Assisted Coding should be reviewed first.
+
+
+## Deploy auto-retry — 26 December 2026
+
+- A deploy on 26 December failed with "No artifacts named github-pages-1 were found" even though the upload step succeeded: a transient GitHub artifact-lookup failure (the site itself stayed live through the branch-based Pages build). A full re-run fixes it, so the workflow now has a `retry-on-transient-failure` job that re-runs the whole run, up to two extra attempts, after a failed deploy. If the deploy fails three times, it stops and the failure email still arrives; check githubstatus.com and re-run manually.

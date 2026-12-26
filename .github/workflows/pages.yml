@@ -79,3 +79,18 @@ jobs:
           curl --fail --silent --show-error --location "$base/engineering-course-data.js" -o /tmp/skillspring-engineering-data.js
           grep -qi "SI base units" /tmp/skillspring-engineering-data.js
 
+  retry-on-transient-failure:
+    # GitHub occasionally fails to find a just-uploaded Pages artifact. Re-run the whole run once or twice.
+    needs: deploy
+    if: always() && needs.deploy.result == 'failure' && github.run_attempt < 3
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Re-run the deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sleep 60
+          gh run rerun "${{ github.run_id }}"
