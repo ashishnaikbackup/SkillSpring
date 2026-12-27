@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:40:24.661Z",
+  "generatedAt": "2026-12-27T08:51:10.843Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -153,16 +153,16 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-26T08:40:24.661Z",
+      "lastContentUpdate": "2026-12-27T08:51:10.843Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-      "title": "Video Friday: Happy Robot Holidays 2026!",
-      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-      "publishedAt": "2026-12-25T17:00:02.000Z",
+      "id": "https://spectrum.ieee.org/analog-ai-chips",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "publishedAt": "2026-12-26T15:00:02.000Z",
       "sourceId": "ieee-spectrum",
       "sourceName": "IEEE Spectrum",
       "category": "Engineering & Electronics"
