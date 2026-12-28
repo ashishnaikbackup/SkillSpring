@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:51:10.843Z",
+  "generatedAt": "2026-12-28T09:50:39.839Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-15T21:42:31.632Z",
+      "lastContentUpdate": "2026-12-28T09:50:39.839Z",
       "itemCount": 1
     },
     {
@@ -65,7 +65,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-23T08:48:29.328Z",
+      "lastContentUpdate": "2026-12-28T09:50:39.839Z",
       "itemCount": 1
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-26T08:40:24.661Z",
+      "lastContentUpdate": "2026-12-28T09:50:39.839Z",
       "itemCount": 1
     },
     {
@@ -153,28 +153,46 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-27T08:51:10.843Z",
+      "lastContentUpdate": "2026-12-28T09:50:39.839Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://spectrum.ieee.org/analog-ai-chips",
-      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "publishedAt": "2026-12-26T15:00:02.000Z",
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
+      "title": "Money Market Operations as on December 27, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
+      "publishedAt": "2026-12-28T12:15:00.000Z",
+      "sourceId": "rbi",
+      "sourceName": "Reserve Bank of India",
+      "category": "Finance & India"
+    },
+    {
+      "id": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "publishedAt": "2026-12-27T15:00:02.000Z",
       "sourceId": "ieee-spectrum",
       "sourceName": "IEEE Spectrum",
       "category": "Engineering & Electronics"
     },
     {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-      "publishedAt": "2026-12-25T17:00:00.000Z",
-      "sourceId": "rbi",
-      "sourceName": "Reserve Bank of India",
-      "category": "Finance & India"
+      "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://blog.python.org/2026/12/spe-refresh/",
+      "title": "Modernising speed.python.org",
+      "url": "https://blog.python.org/2026/12/spe-refresh/",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sourceId": "python",
+      "sourceName": "Python Insider",
+      "category": "Programming"
     },
     {
       "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
@@ -213,15 +231,6 @@
       "category": "Software Development"
     },
     {
-      "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "category": "AI & Data"
-    },
-    {
       "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -256,15 +265,6 @@
       "sourceId": "figma",
       "sourceName": "Figma Blog",
       "category": "Design & Creative"
-    },
-    {
-      "id": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
-      "title": "Python 3.16.0 alpha 3 is now available",
-      "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "sourceId": "python",
-      "sourceName": "Python Insider",
-      "category": "Programming"
     },
     {
       "id": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
