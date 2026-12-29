@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:50:39.839Z",
+  "generatedAt": "2026-12-29T09:38:42.704Z",
   "disclaimer": "Automatically collected publisher headlines with original links. Read the publisher's source for full context. This is not financial, legal or security advice.",
   "sources": [
     {
@@ -21,7 +21,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-23T08:48:29.328Z",
+      "lastContentUpdate": "2026-12-29T09:38:42.704Z",
       "itemCount": 1
     },
     {
@@ -54,7 +54,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-22T08:56:23.345Z",
+      "lastContentUpdate": "2026-12-29T09:38:42.704Z",
       "itemCount": 1
     },
     {
@@ -98,7 +98,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-24T08:53:04.357Z",
+      "lastContentUpdate": "2026-12-29T09:38:42.704Z",
       "itemCount": 1
     },
     {
@@ -109,7 +109,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-28T09:50:39.839Z",
+      "lastContentUpdate": "2026-12-29T09:38:42.704Z",
       "itemCount": 1
     },
     {
@@ -131,7 +131,7 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-06T09:27:04.755Z",
-      "lastContentUpdate": "2026-12-24T08:53:04.357Z",
+      "lastContentUpdate": "2026-12-29T09:38:42.704Z",
       "itemCount": 1
     },
     {
@@ -153,28 +153,64 @@
       "status": "ok",
       "message": "Feed refreshed",
       "lastStatusChange": "2026-11-01T02:06:00.544Z",
-      "lastContentUpdate": "2026-12-28T09:50:39.839Z",
+      "lastContentUpdate": "2026-12-29T09:38:42.704Z",
       "itemCount": 1
     }
   ],
   "items": [
     {
-      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
-      "title": "Money Market Operations as on December 27, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
-      "publishedAt": "2026-12-28T12:15:00.000Z",
+      "id": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+      "title": "Money Market Operations as on December 28, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
+      "publishedAt": "2026-12-29T09:00:00.000Z",
       "sourceId": "rbi",
       "sourceName": "Reserve Bank of India",
       "category": "Finance & India"
     },
     {
-      "id": "https://spectrum.ieee.org/jetzero-blended-wing-body",
-      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-      "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
-      "publishedAt": "2026-12-27T15:00:02.000Z",
+      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+      "publishedAt": "2026-12-29T00:15:13.000Z",
+      "sourceId": "m365-roadmap",
+      "sourceName": "Microsoft 365 Roadmap",
+      "category": "Office & Productivity"
+    },
+    {
+      "id": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "sourceId": "github",
+      "sourceName": "GitHub Blog",
+      "category": "Software Development"
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "category": "AI & Data"
+    },
+    {
+      "id": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "publishedAt": "2026-12-28T15:00:03.000Z",
       "sourceId": "ieee-spectrum",
       "sourceName": "IEEE Spectrum",
       "category": "Engineering & Electronics"
+    },
+    {
+      "id": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "sourceId": "cisa",
+      "sourceName": "CISA Advisories",
+      "category": "Cybersecurity"
     },
     {
       "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -195,24 +231,6 @@
       "category": "Programming"
     },
     {
-      "id": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
-      "title": "Microsoft Edge: Modernized network error pages",
-      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
-      "publishedAt": "2026-12-24T00:00:52.000Z",
-      "sourceId": "m365-roadmap",
-      "sourceName": "Microsoft 365 Roadmap",
-      "category": "Office & Productivity"
-    },
-    {
-      "id": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "sourceId": "cisa",
-      "sourceName": "CISA Advisories",
-      "category": "Cybersecurity"
-    },
-    {
       "id": "https://openai.com/index/animating-worlds",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -222,30 +240,12 @@
       "category": "AI & Data"
     },
     {
-      "id": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "title": "What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "sourceId": "github",
-      "sourceName": "GitHub Blog",
-      "category": "Software Development"
-    },
-    {
       "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "publishedAt": "2026-12-21T18:12:39.000Z",
       "sourceId": "huggingface",
       "sourceName": "Hugging Face Blog",
-      "category": "AI & Data"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "sourceId": "google-ai",
-      "sourceName": "Google AI",
       "category": "AI & Data"
     },
     {
